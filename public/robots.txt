@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://clean-squeaky-louse-u95lwx.teleporthq.app/sitemap.xml
